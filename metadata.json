@@ -1,0 +1,8 @@
+{
+  "name": "B-LabSafe (범서고 B-Lab)",
+  "description": "made by 범서고등학교 비랩 - 범서고등학교 과학실험실 시약 검색, 폐액 분류 및 안전 취급 보조 시스템",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
